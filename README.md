@@ -20,6 +20,4 @@ Android enthusiast | Low-level tinkerer | Breaking and building things
 
 ---
 
-![GitHub Snakes](https://raw.githubusercontent.com/coolishsecv2/coolishsecv2/output/snake.svg)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=coolishsecv2&theme=dracula)
