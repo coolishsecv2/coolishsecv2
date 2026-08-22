@@ -2,14 +2,6 @@
 
 ![v1per](v1per.gif)
 
-```
-   ______                __               
-  / ____/___  _________ _/ /_  _________ _
- / /   / __ \/ ___/ __ `/ __ \/ ___/ __ `/  _
-/ /___/ /_/ / /  / /_/ / /_/ / /  / /_/ /  (_)
-\____/\____/_/   \__,_/_.___/_/   \__,_/  /
-```
-
 ### Currently working with
 
 [![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](https://isocpp.org/)
