@@ -1,4 +1,4 @@
-# Hello, I'm coolishsecv2
+# Hello, I'm v1per
 
 ![v1per](v1per.gif)
 
@@ -21,12 +21,13 @@
 ### Environment
 
 ![Windows](https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### About
 
 Android enthusiast | Low-level tinkerer | Breaking and building things
 
 ---
+
+![GitHub Snakes](https://raw.githubusercontent.com/coolishsecv2/coolishsecv2/output/snake.svg)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=coolishsecv2&show_icons=true&theme=radical&hide_border=true)
